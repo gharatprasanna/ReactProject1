@@ -1,0 +1,24 @@
+.container{
+    display: flex;
+    gap:40px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.card {
+  border: none;
+  border-radius: 8px;
+  padding: 30px;
+  height: 100%;
+  text-align: center;
+  background-color: #EFF2F4;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.treat{
+    clip-path: circle(50% at 50% 50%);
+}
+@media (min-width:768px) {
+    .spoon{
+    padding-left: 100px;
+}
+    
+}

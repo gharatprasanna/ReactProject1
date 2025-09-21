@@ -1,0 +1,181 @@
+@charset "utf-8";
+html{
+    font-size: 16px;
+}
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+ 
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+}
+img,video{
+    object-fit: cover;
+}
+body{
+    background-color: #FFFFFF;
+}
+
+.HeroSection{
+    background-image: url(/images/slide-1.jpg);
+    height: 800px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+
+    
+}
+
+
+.btnRead{
+    padding: 10px 20px;
+    background-color:#71cd29;
+    border-radius: 5px;
+    border: none;
+  
+    
+}
+.Appointment{
+    background-color: #71cd29;
+}
+
+.fact{
+   
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   padding-left: 0px;
+    height: 50x;
+    width: 50px;
+    line-height: 20px;
+   
+   
+    
+}
+.dolor{
+    width: 100%;
+
+}
+.best{
+    font-size: 60px;
+}
+.btn2{
+    background: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+  padding: 20px 40px;
+}
+.care{
+    color: #2d2d2d;
+    font-weight: 500;
+     padding-top: 0px;
+     
+}
+.rays{
+    background-image: url(/images/facts-bg.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    width: 100%;
+    height:600px;
+
+    padding: 100px;
+    text-align: center;
+    
+}
+.ilogo{
+    width: 30px;
+    height: 30px;
+}
+.info{
+    font-size: 15px;
+}
+.mainFooter{
+    background-image: url(/images/footer-bg.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    width: 100%;
+    height: 800px;
+    /* padding: 100px; */
+    text-align: center;
+    opacity: 1;
+}
+.dentist{
+    width: 100%;
+    height: 100%;
+
+}
+.input1{
+    padding: 20px 40px;
+}
+.btn3{
+    padding: 20px 40px;
+    border-radius: 5px;
+    background-color: #2d2d2d;
+    color: #71cd29;
+}
+.Services{
+    background-color: #eff2f4;
+}
+.tempus{
+color:#828282;
+}
+
+@media(min-width:768px){
+.HeroSection{
+  line-height: 30px;
+   padding-top: 300px;
+   padding-left:200px;
+}
+.dolor{
+    width: 55%;
+}
+.free{
+    align-items: center;
+    padding: 50px;
+}
+.brush{
+    padding: 100px;
+}
+.dentist{
+    width: 400px;
+    height: 400px;
+}
+
+.rays{
+    height: 500px;
+}
+.ilogo{
+    height: 100px;
+    width:100px;
+}
+.mainFooter{
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.row, 
+[class*="col-"] {
+  margin: initial;
+  padding: initial;
+}
+
+}
+
+@media(min-width:1024px){
+
+}
